@@ -1,0 +1,19 @@
+# criar network no Docker
+docker network create library-network
+
+# PARA RODAR OS CONTAINERS EM BACKGROUND ADICIONAR a FLAG -d
+
+# Rodar container Postgre na versão 16.3
+docker run --name librarydb -p 5432:5432 -e POSTGRES_PASSWORD=postgres -e POSTGRES_USER=postgres -e POSTGRES_DB=library --network library-network postgres:16.3
+
+# Rodar container PGadmin 4 na versão 8.9
+docker run --name pgadmin4 -p 15432:80 -e PGADMIN_DEFAULT_EMAIL=admin@admin.com -e PGADMIN_DEFAULT_PASSWORD=admin --network library-network dpage/pgadmin4:8.9
+
+# COMANDOS DOCKER
+# docker stop {name}
+# docker ps
+# docker ps -a
+# docker container rm {name}
+
+# COMANDOS CHECK PORT CMD
+# netstat -aof | findstr {numero da porta}
