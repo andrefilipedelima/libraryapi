@@ -1,0 +1,7 @@
+ctrl + tab; mudar de aba
+ctrl + D; duplicar linha
+ctrl + R; abre o replace
+shift + shift; abre o search
+atl + shift + seta; move a linha
+adicionar .var; cria variável
+

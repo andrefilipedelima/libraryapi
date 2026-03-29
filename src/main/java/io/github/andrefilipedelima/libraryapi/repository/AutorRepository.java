@@ -10,4 +10,6 @@ import java.util.UUID;
 @Component
 @Repository
 public interface AutorRepository extends JpaRepository<Autor, UUID> {
+
+
 }
